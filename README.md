@@ -4,10 +4,6 @@
 
 <h1 align="center">dimensional-drawing ✏️📐</h1>
 
-[English](docs/i18n/README.en.md) | [日本語](docs/i18n/README.ja.md) | [한국어](docs/i18n/README.ko.md) | [简体中文](docs/i18n/README.zh-CN.md)
-
-This fork of [enesozturk/dimensional-drawing](https://github.com/enesozturk/dimensional-drawing) contains agent skills for measured UI component diagrams and animated technical drawings. The original examples, attribution, and MIT license are preserved.
-
 <p align="center">
   <b>Give it a UI component, get back a one-page technical drawing of it.</b><br>
   Paddings, gaps, corner radii, layers and viewport placement, measured and labeled like Apple's dimensional drawings.
